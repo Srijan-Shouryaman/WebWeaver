@@ -1,0 +1,522 @@
+{
+  "version": "1.0.0",
+  "gsapVersion": "3.15.1",
+  "runtime": {
+    "sharedFiles": [
+      "library/gsap/_shared/gsap-runtime.ts"
+    ],
+    "npmDependencies": {
+      "gsap": "3.15.1",
+      "@gsap/react": "^2.1.2"
+    },
+    "cdn": {
+      "core": "https://cdn.jsdelivr.net/npm/gsap@3.15.1/dist/gsap.min.js",
+      "scrollTrigger": "https://cdn.jsdelivr.net/npm/gsap@3.15.1/dist/ScrollTrigger.min.js",
+      "splitText": "https://cdn.jsdelivr.net/npm/gsap@3.15.1/dist/SplitText.min.js"
+    }
+  },
+  "effects": [
+    {
+      "id": "bento-spotlight",
+      "name": "Bento Card Pointer Spotlight",
+      "description": "Hover-capable pointer glow driving --spot-x, --spot-y, and --spot-opacity CSS variables via gsap.quickTo.",
+      "reactComponent": "BentoSpotlight",
+      "importPath": "./bento-spotlight/Effect",
+      "surface": [
+        "landing"
+      ],
+      "lcpSafe": true,
+      "mediaQuery": "(hover: hover) and (prefers-reduced-motion: no-preference)",
+      "plugins": [],
+      "properties": {
+        "radius": {
+          "type": "number",
+          "default": 320,
+          "description": "Spotlight radial gradient radius in pixels"
+        },
+        "color": {
+          "type": "string",
+          "default": "rgba(255,255,255,0.10)",
+          "description": "Spotlight glow color"
+        }
+      }
+    },
+    {
+      "id": "clip-reveal",
+      "name": "Clip Path Reveal",
+      "description": "Directional inset clip-path curtain reveal that clears clipPath on completion.",
+      "reactComponent": "ClipReveal",
+      "importPath": "./clip-reveal/Effect",
+      "surface": [
+        "landing"
+      ],
+      "lcpSafe": false,
+      "mediaQuery": "(prefers-reduced-motion: no-preference)",
+      "plugins": [],
+      "properties": {
+        "direction": {
+          "type": "string",
+          "enum": [
+            "up",
+            "down",
+            "left",
+            "right"
+          ],
+          "default": "up",
+          "description": "Direction the reveal sweeps toward"
+        },
+        "duration": {
+          "type": "number",
+          "default": 0.9,
+          "description": "Animation duration in seconds"
+        },
+        "delay": {
+          "type": "number",
+          "default": 0,
+          "description": "Delay before starting in seconds"
+        },
+        "ease": {
+          "type": "string",
+          "default": "power3.inOut",
+          "description": "GSAP easing curve"
+        },
+        "start": {
+          "type": "string",
+          "default": "top 85%",
+          "description": "ScrollTrigger start position"
+        }
+      }
+    },
+    {
+      "id": "count-up",
+      "name": "Animated Metric Count Up",
+      "description": "Scroll-triggered numeric counter with configurable decimals, prefix, suffix, and thousands separator.",
+      "reactComponent": "CountUp",
+      "importPath": "./count-up/Effect",
+      "surface": [
+        "landing",
+        "inner"
+      ],
+      "lcpSafe": true,
+      "mediaQuery": "(prefers-reduced-motion: no-preference)",
+      "plugins": [],
+      "properties": {
+        "target": {
+          "type": "number",
+          "default": 0,
+          "description": "Target numeric value (when 0, parses the numeric value from the element text)"
+        },
+        "duration": {
+          "type": "number",
+          "default": 1.6,
+          "description": "Count duration in seconds"
+        },
+        "decimals": {
+          "type": "number",
+          "default": 0,
+          "description": "Number of decimal places to display"
+        },
+        "prefix": {
+          "type": "string",
+          "default": "",
+          "description": "String prepended before the formatted number"
+        },
+        "suffix": {
+          "type": "string",
+          "default": "",
+          "description": "String appended after the formatted number"
+        },
+        "separator": {
+          "type": "string",
+          "default": ",",
+          "description": "Thousands grouping separator"
+        },
+        "start": {
+          "type": "string",
+          "default": "top 88%",
+          "description": "ScrollTrigger start position"
+        }
+      }
+    },
+    {
+      "id": "fade-up",
+      "name": "Fade Up Reveal",
+      "description": "Smooth GPU-composited upward fade-in triggered on scroll.",
+      "reactComponent": "FadeUp",
+      "importPath": "./fade-up/Effect",
+      "surface": [
+        "landing",
+        "inner"
+      ],
+      "lcpSafe": false,
+      "mediaQuery": "(prefers-reduced-motion: no-preference)",
+      "plugins": [],
+      "properties": {
+        "y": {
+          "type": "number",
+          "default": 32,
+          "description": "Initial vertical offset in pixels"
+        },
+        "duration": {
+          "type": "number",
+          "default": 0.75,
+          "description": "Animation duration in seconds"
+        },
+        "delay": {
+          "type": "number",
+          "default": 0,
+          "description": "Delay before starting in seconds"
+        },
+        "stagger": {
+          "type": "number",
+          "default": 0,
+          "description": "Optional stagger in seconds across direct children when > 0"
+        },
+        "ease": {
+          "type": "string",
+          "default": "power3.out",
+          "description": "GSAP easing curve"
+        },
+        "start": {
+          "type": "string",
+          "default": "top 85%",
+          "description": "ScrollTrigger start position"
+        }
+      }
+    },
+    {
+      "id": "magnetic",
+      "name": "Magnetic Pointer Pull",
+      "description": "Hover-capable pointer attraction using gsap.quickTo on X/Y transforms with clean listener teardown.",
+      "reactComponent": "Magnetic",
+      "importPath": "./magnetic/Effect",
+      "surface": [
+        "landing",
+        "inner"
+      ],
+      "lcpSafe": true,
+      "mediaQuery": "(hover: hover) and (prefers-reduced-motion: no-preference)",
+      "plugins": [],
+      "properties": {
+        "strength": {
+          "type": "number",
+          "default": 0.35,
+          "description": "Pointer pull factor relative to element center"
+        },
+        "ease": {
+          "type": "string",
+          "default": "power3.out",
+          "description": "GSAP easing curve for pointer tracking"
+        },
+        "duration": {
+          "type": "number",
+          "default": 0.45,
+          "description": "Tracking settle duration in seconds"
+        }
+      }
+    },
+    {
+      "id": "marquee-loop",
+      "name": "Seamless Marquee Loop",
+      "description": "Infinite GPU-composited horizontal ticker loop with hover pause and clean clone teardown.",
+      "reactComponent": "MarqueeLoop",
+      "importPath": "./marquee-loop/Effect",
+      "surface": [
+        "landing"
+      ],
+      "lcpSafe": true,
+      "mediaQuery": "(prefers-reduced-motion: no-preference)",
+      "plugins": [],
+      "properties": {
+        "duration": {
+          "type": "number",
+          "default": 24,
+          "description": "Seconds for one complete track cycle"
+        },
+        "direction": {
+          "type": "string",
+          "enum": [
+            "left",
+            "right"
+          ],
+          "default": "left",
+          "description": "Scroll travel direction"
+        },
+        "pauseOnHover": {
+          "type": "boolean",
+          "default": true,
+          "description": "Pause marquee playback while pointer hovers over the container"
+        }
+      }
+    },
+    {
+      "id": "parallax-y",
+      "name": "Vertical Scroll Parallax",
+      "description": "Scrubbed GPU transform parallax shift along the Y axis while scrolling through a section.",
+      "reactComponent": "ParallaxY",
+      "importPath": "./parallax-y/Effect",
+      "surface": [
+        "landing"
+      ],
+      "lcpSafe": true,
+      "mediaQuery": "(prefers-reduced-motion: no-preference)",
+      "plugins": [],
+      "properties": {
+        "speed": {
+          "type": "number",
+          "default": -60,
+          "description": "Total vertical pixel shift across the scroll range (negative moves upward faster)"
+        },
+        "scrub": {
+          "type": "number",
+          "default": 0.6,
+          "description": "ScrollTrigger scrub smoothing in seconds"
+        },
+        "start": {
+          "type": "string",
+          "default": "top bottom",
+          "description": "ScrollTrigger start position"
+        },
+        "end": {
+          "type": "string",
+          "default": "bottom top",
+          "description": "ScrollTrigger end position"
+        }
+      }
+    },
+    {
+      "id": "pinned-horizontal",
+      "name": "Pinned Horizontal Track",
+      "description": "Desktop-only pinned scroll section translating a horizontal track along the X axis.",
+      "reactComponent": "PinnedHorizontal",
+      "importPath": "./pinned-horizontal/Effect",
+      "surface": [
+        "landing"
+      ],
+      "lcpSafe": true,
+      "mediaQuery": "(min-width: 768px) and (prefers-reduced-motion: no-preference)",
+      "plugins": [],
+      "properties": {
+        "scrub": {
+          "type": "number",
+          "default": 1,
+          "description": "ScrollTrigger scrub smoothing in seconds"
+        },
+        "endMultiplier": {
+          "type": "number",
+          "default": 1,
+          "description": "Multiplier applied to horizontal travel distance for vertical scroll length"
+        },
+        "trackSelector": {
+          "type": "string",
+          "default": "[data-gsap-track]",
+          "description": "CSS selector for the horizontal inner track element"
+        }
+      }
+    },
+    {
+      "id": "scale-reveal",
+      "name": "Scale Reveal",
+      "description": "Subtle zoom-in and upward fade reveal triggered on scroll.",
+      "reactComponent": "ScaleReveal",
+      "importPath": "./scale-reveal/Effect",
+      "surface": [
+        "landing",
+        "inner"
+      ],
+      "lcpSafe": false,
+      "mediaQuery": "(prefers-reduced-motion: no-preference)",
+      "plugins": [],
+      "properties": {
+        "scale": {
+          "type": "number",
+          "default": 0.94,
+          "description": "Initial scale factor before revealing to 1"
+        },
+        "y": {
+          "type": "number",
+          "default": 24,
+          "description": "Initial vertical offset in pixels"
+        },
+        "duration": {
+          "type": "number",
+          "default": 0.8,
+          "description": "Animation duration in seconds"
+        },
+        "delay": {
+          "type": "number",
+          "default": 0,
+          "description": "Delay before starting in seconds"
+        },
+        "ease": {
+          "type": "string",
+          "default": "power2.out",
+          "description": "GSAP easing curve"
+        },
+        "start": {
+          "type": "string",
+          "default": "top 85%",
+          "description": "ScrollTrigger start position"
+        }
+      }
+    },
+    {
+      "id": "scroll-scale-scrub",
+      "name": "Scroll Scale & Tilt Scrub",
+      "description": "Scrubbed perspective scale and subtle X-axis tilt settling flat as a media showcase scrolls into view.",
+      "reactComponent": "ScrollScaleScrub",
+      "importPath": "./scroll-scale-scrub/Effect",
+      "surface": [
+        "landing"
+      ],
+      "lcpSafe": true,
+      "mediaQuery": "(prefers-reduced-motion: no-preference)",
+      "plugins": [],
+      "properties": {
+        "fromScale": {
+          "type": "number",
+          "default": 0.88,
+          "description": "Starting scale factor at the beginning of the scrub range"
+        },
+        "toScale": {
+          "type": "number",
+          "default": 1,
+          "description": "Ending scale factor at the end of the scrub range"
+        },
+        "fromRotateX": {
+          "type": "number",
+          "default": 8,
+          "description": "Starting 3D X-axis rotation in degrees"
+        },
+        "scrub": {
+          "type": "number",
+          "default": 0.75,
+          "description": "ScrollTrigger scrub smoothing in seconds"
+        },
+        "start": {
+          "type": "string",
+          "default": "top 90%",
+          "description": "ScrollTrigger start position"
+        },
+        "end": {
+          "type": "string",
+          "default": "top 30%",
+          "description": "ScrollTrigger end position"
+        }
+      }
+    },
+    {
+      "id": "split-text",
+      "name": "Split Text Reveal",
+      "description": "Masked line, word, or character typography reveal powered by GSAP SplitText with accessible SR-only sibling.",
+      "reactComponent": "SplitTextReveal",
+      "importPath": "./split-text/Effect",
+      "surface": [
+        "landing"
+      ],
+      "lcpSafe": false,
+      "mediaQuery": "(prefers-reduced-motion: no-preference)",
+      "plugins": [
+        "SplitText"
+      ],
+      "properties": {
+        "mode": {
+          "type": "string",
+          "enum": [
+            "words",
+            "chars",
+            "lines"
+          ],
+          "default": "words",
+          "description": "Split granularity and mask unit"
+        },
+        "yPercent": {
+          "type": "number",
+          "default": 110,
+          "description": "Initial vertical percentage offset inside each mask"
+        },
+        "stagger": {
+          "type": "number",
+          "default": 0.035,
+          "description": "Stagger delay in seconds between revealed tokens"
+        },
+        "duration": {
+          "type": "number",
+          "default": 0.7,
+          "description": "Animation duration per token in seconds"
+        },
+        "delay": {
+          "type": "number",
+          "default": 0,
+          "description": "Delay before starting in seconds"
+        },
+        "ease": {
+          "type": "string",
+          "default": "power3.out",
+          "description": "GSAP easing curve"
+        },
+        "start": {
+          "type": "string",
+          "default": "top 88%",
+          "description": "ScrollTrigger start position"
+        }
+      }
+    },
+    {
+      "id": "stagger-children",
+      "name": "Staggered Children Reveal",
+      "description": "Cascading entrance animation across child items matched by selector.",
+      "reactComponent": "StaggerChildren",
+      "importPath": "./stagger-children/Effect",
+      "surface": [
+        "landing",
+        "inner"
+      ],
+      "lcpSafe": false,
+      "mediaQuery": "(prefers-reduced-motion: no-preference)",
+      "plugins": [],
+      "properties": {
+        "y": {
+          "type": "number",
+          "default": 28,
+          "description": "Initial vertical offset in pixels"
+        },
+        "x": {
+          "type": "number",
+          "default": 0,
+          "description": "Initial horizontal offset in pixels"
+        },
+        "scale": {
+          "type": "number",
+          "default": 1,
+          "description": "Initial scale factor"
+        },
+        "stagger": {
+          "type": "number",
+          "default": 0.08,
+          "description": "Delay in seconds between each child entrance"
+        },
+        "duration": {
+          "type": "number",
+          "default": 0.65,
+          "description": "Animation duration per child in seconds"
+        },
+        "ease": {
+          "type": "string",
+          "default": "power3.out",
+          "description": "GSAP easing curve"
+        },
+        "start": {
+          "type": "string",
+          "default": "top 85%",
+          "description": "ScrollTrigger start position"
+        },
+        "selector": {
+          "type": "string",
+          "default": ":scope > *",
+          "description": "CSS selector scoped to the container matching child elements"
+        }
+      }
+    }
+  ]
+}

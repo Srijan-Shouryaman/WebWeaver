@@ -1,0 +1,27 @@
+{
+  "id": "pinned-horizontal",
+  "name": "Pinned Horizontal Track",
+  "description": "Desktop-only pinned scroll section translating a horizontal track along the X axis.",
+  "reactComponent": "PinnedHorizontal",
+  "surface": ["landing"],
+  "lcpSafe": true,
+  "mediaQuery": "(min-width: 768px) and (prefers-reduced-motion: no-preference)",
+  "plugins": [],
+  "properties": {
+    "scrub": {
+      "type": "number",
+      "default": 1,
+      "description": "ScrollTrigger scrub smoothing in seconds"
+    },
+    "endMultiplier": {
+      "type": "number",
+      "default": 1,
+      "description": "Multiplier applied to horizontal travel distance for vertical scroll length"
+    },
+    "trackSelector": {
+      "type": "string",
+      "default": "[data-gsap-track]",
+      "description": "CSS selector for the horizontal inner track element"
+    }
+  }
+}

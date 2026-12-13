@@ -1,0 +1,48 @@
+{
+  "id": "split-text",
+  "name": "Split Text Reveal",
+  "description": "Masked line, word, or character typography reveal powered by GSAP SplitText with accessible SR-only sibling.",
+  "reactComponent": "SplitTextReveal",
+  "surface": ["landing"],
+  "lcpSafe": false,
+  "mediaQuery": "(prefers-reduced-motion: no-preference)",
+  "plugins": ["SplitText"],
+  "properties": {
+    "mode": {
+      "type": "string",
+      "enum": ["words", "chars", "lines"],
+      "default": "words",
+      "description": "Split granularity and mask unit"
+    },
+    "yPercent": {
+      "type": "number",
+      "default": 110,
+      "description": "Initial vertical percentage offset inside each mask"
+    },
+    "stagger": {
+      "type": "number",
+      "default": 0.035,
+      "description": "Stagger delay in seconds between revealed tokens"
+    },
+    "duration": {
+      "type": "number",
+      "default": 0.7,
+      "description": "Animation duration per token in seconds"
+    },
+    "delay": {
+      "type": "number",
+      "default": 0,
+      "description": "Delay before starting in seconds"
+    },
+    "ease": {
+      "type": "string",
+      "default": "power3.out",
+      "description": "GSAP easing curve"
+    },
+    "start": {
+      "type": "string",
+      "default": "top 88%",
+      "description": "ScrollTrigger start position"
+    }
+  }
+}

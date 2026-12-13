@@ -1,0 +1,28 @@
+{
+  "id": "marquee-loop",
+  "name": "Seamless Marquee Loop",
+  "description": "Infinite GPU-composited horizontal ticker loop with hover pause and clean clone teardown.",
+  "reactComponent": "MarqueeLoop",
+  "surface": ["landing"],
+  "lcpSafe": true,
+  "mediaQuery": "(prefers-reduced-motion: no-preference)",
+  "plugins": [],
+  "properties": {
+    "duration": {
+      "type": "number",
+      "default": 24,
+      "description": "Seconds for one complete track cycle"
+    },
+    "direction": {
+      "type": "string",
+      "enum": ["left", "right"],
+      "default": "left",
+      "description": "Scroll travel direction"
+    },
+    "pauseOnHover": {
+      "type": "boolean",
+      "default": true,
+      "description": "Pause marquee playback while pointer hovers over the container"
+    }
+  }
+}

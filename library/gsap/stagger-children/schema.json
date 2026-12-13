@@ -1,0 +1,52 @@
+{
+  "id": "stagger-children",
+  "name": "Staggered Children Reveal",
+  "description": "Cascading entrance animation across child items matched by selector.",
+  "reactComponent": "StaggerChildren",
+  "surface": ["landing", "inner"],
+  "lcpSafe": false,
+  "mediaQuery": "(prefers-reduced-motion: no-preference)",
+  "plugins": [],
+  "properties": {
+    "y": {
+      "type": "number",
+      "default": 28,
+      "description": "Initial vertical offset in pixels"
+    },
+    "x": {
+      "type": "number",
+      "default": 0,
+      "description": "Initial horizontal offset in pixels"
+    },
+    "scale": {
+      "type": "number",
+      "default": 1,
+      "description": "Initial scale factor"
+    },
+    "stagger": {
+      "type": "number",
+      "default": 0.08,
+      "description": "Delay in seconds between each child entrance"
+    },
+    "duration": {
+      "type": "number",
+      "default": 0.65,
+      "description": "Animation duration per child in seconds"
+    },
+    "ease": {
+      "type": "string",
+      "default": "power3.out",
+      "description": "GSAP easing curve"
+    },
+    "start": {
+      "type": "string",
+      "default": "top 85%",
+      "description": "ScrollTrigger start position"
+    },
+    "selector": {
+      "type": "string",
+      "default": ":scope > *",
+      "description": "CSS selector scoped to the container matching child elements"
+    }
+  }
+}

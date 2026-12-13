@@ -1,0 +1,36 @@
+{
+  "version": "1.0.0",
+  "source": "Distilled from emilkowalski/skills (MIT) for WebWeaver GSAP 3.15.1 + CSS + shadcn/ui",
+  "files": [
+    {
+      "path": "library/taste/motion-rules.md",
+      "audience": ["Designer", "Reviewer", "Coder"],
+      "summary": "Animation decision framework, easing curves (--ease-out, never ease-in), durations, physicality, GSAP preset mapping"
+    },
+    {
+      "path": "library/taste/choreography.md",
+      "audience": ["Designer"],
+      "summary": "Lead/Support/Decoration/Static section casting, stagger budgets, hero and below-the-fold beat coordination"
+    },
+    {
+      "path": "library/taste/polish-checklist.md",
+      "audience": ["Designer", "Coder"],
+      "summary": "Typography optical tracking, tabular-nums, :active press scale, capability-gated hovers, mobile-native baseline"
+    },
+    {
+      "path": "library/taste/restraint.md",
+      "audience": ["Designer", "Reviewer"],
+      "summary": "Subtraction gate, anti-patterns to delete/reduce, prefers-reduced-motion philosophy"
+    },
+    {
+      "path": "library/taste/review-format.md",
+      "audience": ["Reviewer"],
+      "summary": "Before/After/Why review table format, Desktop/Mobile CLS audit checklist, taste ledger handoff"
+    },
+    {
+      "path": "library/taste/DESIGN-TEMPLATE.md",
+      "audience": ["Planner", "Designer", "Reviewer", "Coder"],
+      "summary": "Per-project DESIGN.md taste ledger template and cross-project promotion policy"
+    }
+  ]
+}

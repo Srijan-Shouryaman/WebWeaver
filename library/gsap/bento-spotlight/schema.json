@@ -1,0 +1,22 @@
+{
+  "id": "bento-spotlight",
+  "name": "Bento Card Pointer Spotlight",
+  "description": "Hover-capable pointer glow driving --spot-x, --spot-y, and --spot-opacity CSS variables via gsap.quickTo.",
+  "reactComponent": "BentoSpotlight",
+  "surface": ["landing"],
+  "lcpSafe": true,
+  "mediaQuery": "(hover: hover) and (prefers-reduced-motion: no-preference)",
+  "plugins": [],
+  "properties": {
+    "radius": {
+      "type": "number",
+      "default": 320,
+      "description": "Spotlight radial gradient radius in pixels"
+    },
+    "color": {
+      "type": "string",
+      "default": "rgba(255,255,255,0.10)",
+      "description": "Spotlight glow color"
+    }
+  }
+}

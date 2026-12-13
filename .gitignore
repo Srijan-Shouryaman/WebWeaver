@@ -1,0 +1,12 @@
+node_modules/
+.DS_Store
+*.tsbuildinfo
+test-results/
+.tmp-*/
+.npm-cache/
+__pycache__/
+*.pyc
+library/inspirations/*
+!library/inspirations/README.md
+projects/*
+!projects/README.md

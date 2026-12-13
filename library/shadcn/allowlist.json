@@ -1,0 +1,73 @@
+{
+  "version": "1.0.0",
+  "description": "Vetted UI libraries and copy-paste landing block sources permitted in Phase 2 React/Next.js builds. All entries must be permissively licensed and strictly free of framer-motion/motion.",
+  "forbiddenPackages": [
+    "framer-motion",
+    "motion",
+    "@motionone/dom",
+    "react-spring",
+    "@react-spring/web"
+  ],
+  "allowedUiPackages": [
+    "react",
+    "react-dom",
+    "react-router",
+    "react-router-dom",
+    "next",
+    "gsap",
+    "@gsap/react",
+    "lucide-react",
+    "clsx",
+    "tailwind-merge",
+    "class-variance-authority",
+    "radix-ui",
+    "@radix-ui/react-accordion",
+    "@radix-ui/react-avatar",
+    "@radix-ui/react-checkbox",
+    "@radix-ui/react-dialog",
+    "@radix-ui/react-dropdown-menu",
+    "@radix-ui/react-label",
+    "@radix-ui/react-navigation-menu",
+    "@radix-ui/react-popover",
+    "@radix-ui/react-select",
+    "@radix-ui/react-separator",
+    "@radix-ui/react-slot",
+    "@radix-ui/react-switch",
+    "@radix-ui/react-tabs",
+    "@radix-ui/react-tooltip",
+    "sonner",
+    "cmdk",
+    "vaul",
+    "recharts",
+    "@tanstack/react-table"
+  ],
+  "landingBlockSources": [
+    {
+      "id": "shadcn-official",
+      "name": "Official shadcn/ui Blocks & Primitives",
+      "url": "https://ui.shadcn.com",
+      "license": "MIT",
+      "surfaces": ["landing", "inner"],
+      "framerMotionFree": true,
+      "notes": "Default for all inner/app UI and baseline landing components."
+    },
+    {
+      "id": "webweaver-gsap-presets",
+      "name": "WebWeaver Paired GSAP 3.15.1 Effects",
+      "url": "local://library/gsap/catalog.json",
+      "license": "MIT",
+      "surfaces": ["landing"],
+      "framerMotionFree": true,
+      "notes": "12 verified paired effects pinned to GSAP 3.15.1 + @gsap/react."
+    },
+    {
+      "id": "tailark-static",
+      "name": "Tailark Marketing Blocks (Static / CSS-only subset)",
+      "url": "https://tailark.com",
+      "license": "MIT",
+      "surfaces": ["landing"],
+      "framerMotionFree": true,
+      "notes": "Only static layout blocks; strip any motion/react wrappers and replace with WebWeaver GSAP presets."
+    }
+  ]
+}

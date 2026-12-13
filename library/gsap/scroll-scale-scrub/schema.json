@@ -1,0 +1,42 @@
+{
+  "id": "scroll-scale-scrub",
+  "name": "Scroll Scale & Tilt Scrub",
+  "description": "Scrubbed perspective scale and subtle X-axis tilt settling flat as a media showcase scrolls into view.",
+  "reactComponent": "ScrollScaleScrub",
+  "surface": ["landing"],
+  "lcpSafe": true,
+  "mediaQuery": "(prefers-reduced-motion: no-preference)",
+  "plugins": [],
+  "properties": {
+    "fromScale": {
+      "type": "number",
+      "default": 0.88,
+      "description": "Starting scale factor at the beginning of the scrub range"
+    },
+    "toScale": {
+      "type": "number",
+      "default": 1,
+      "description": "Ending scale factor at the end of the scrub range"
+    },
+    "fromRotateX": {
+      "type": "number",
+      "default": 8,
+      "description": "Starting 3D X-axis rotation in degrees"
+    },
+    "scrub": {
+      "type": "number",
+      "default": 0.75,
+      "description": "ScrollTrigger scrub smoothing in seconds"
+    },
+    "start": {
+      "type": "string",
+      "default": "top 90%",
+      "description": "ScrollTrigger start position"
+    },
+    "end": {
+      "type": "string",
+      "default": "top 30%",
+      "description": "ScrollTrigger end position"
+    }
+  }
+}

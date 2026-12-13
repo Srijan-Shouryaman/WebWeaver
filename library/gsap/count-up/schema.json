@@ -1,0 +1,47 @@
+{
+  "id": "count-up",
+  "name": "Animated Metric Count Up",
+  "description": "Scroll-triggered numeric counter with configurable decimals, prefix, suffix, and thousands separator.",
+  "reactComponent": "CountUp",
+  "surface": ["landing", "inner"],
+  "lcpSafe": true,
+  "mediaQuery": "(prefers-reduced-motion: no-preference)",
+  "plugins": [],
+  "properties": {
+    "target": {
+      "type": "number",
+      "default": 0,
+      "description": "Target numeric value (when 0, parses the numeric value from the element text)"
+    },
+    "duration": {
+      "type": "number",
+      "default": 1.6,
+      "description": "Count duration in seconds"
+    },
+    "decimals": {
+      "type": "number",
+      "default": 0,
+      "description": "Number of decimal places to display"
+    },
+    "prefix": {
+      "type": "string",
+      "default": "",
+      "description": "String prepended before the formatted number"
+    },
+    "suffix": {
+      "type": "string",
+      "default": "",
+      "description": "String appended after the formatted number"
+    },
+    "separator": {
+      "type": "string",
+      "default": ",",
+      "description": "Thousands grouping separator"
+    },
+    "start": {
+      "type": "string",
+      "default": "top 88%",
+      "description": "ScrollTrigger start position"
+    }
+  }
+}

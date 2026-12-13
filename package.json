@@ -1,0 +1,29 @@
+{
+  "name": "webweaver-studio",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "scripts": {
+    "validate:gsap": "node scripts/validate_gsap_library.mjs",
+    "validate:gsap:strict": "node scripts/validate_gsap_library.mjs --strict-jsmin",
+    "typecheck:gsap": "tsc -p tsconfig.gsap.json --noEmit",
+    "test:gsap": "node scripts/test_gsap_runtime.mjs",
+    "test:gsap:react": "node scripts/test_gsap_react.mjs",
+    "catalog:build": "node scripts/build_catalog.mjs",
+    "catalog:serve": "node scripts/serve_catalog.mjs",
+    "test:catalog": "node scripts/test_catalog_flow.mjs",
+    "scaffold": "node scripts/scaffold_project.mjs",
+    "test:phase2": "uv run python scripts/test_verify_phase2.py"
+  },
+  "devDependencies": {
+    "@gsap/react": "2.1.2",
+    "@types/react": "^19.0.0",
+    "@types/react-dom": "^19.3.0",
+    "esbuild": "^0.28.2",
+    "gsap": "3.15.1",
+    "playwright": "^1.51.0",
+    "react": "^19.0.0",
+    "react-dom": "^19.3.1",
+    "typescript": "^5.7.0"
+  }
+}

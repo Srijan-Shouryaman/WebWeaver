@@ -1,0 +1,27 @@
+{
+  "id": "magnetic",
+  "name": "Magnetic Pointer Pull",
+  "description": "Hover-capable pointer attraction using gsap.quickTo on X/Y transforms with clean listener teardown.",
+  "reactComponent": "Magnetic",
+  "surface": ["landing", "inner"],
+  "lcpSafe": true,
+  "mediaQuery": "(hover: hover) and (prefers-reduced-motion: no-preference)",
+  "plugins": [],
+  "properties": {
+    "strength": {
+      "type": "number",
+      "default": 0.35,
+      "description": "Pointer pull factor relative to element center"
+    },
+    "ease": {
+      "type": "string",
+      "default": "power3.out",
+      "description": "GSAP easing curve for pointer tracking"
+    },
+    "duration": {
+      "type": "number",
+      "default": 0.45,
+      "description": "Tracking settle duration in seconds"
+    }
+  }
+}

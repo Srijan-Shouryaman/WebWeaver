@@ -1,0 +1,42 @@
+{
+  "id": "scale-reveal",
+  "name": "Scale Reveal",
+  "description": "Subtle zoom-in and upward fade reveal triggered on scroll.",
+  "reactComponent": "ScaleReveal",
+  "surface": ["landing", "inner"],
+  "lcpSafe": false,
+  "mediaQuery": "(prefers-reduced-motion: no-preference)",
+  "plugins": [],
+  "properties": {
+    "scale": {
+      "type": "number",
+      "default": 0.94,
+      "description": "Initial scale factor before revealing to 1"
+    },
+    "y": {
+      "type": "number",
+      "default": 24,
+      "description": "Initial vertical offset in pixels"
+    },
+    "duration": {
+      "type": "number",
+      "default": 0.8,
+      "description": "Animation duration in seconds"
+    },
+    "delay": {
+      "type": "number",
+      "default": 0,
+      "description": "Delay before starting in seconds"
+    },
+    "ease": {
+      "type": "string",
+      "default": "power2.out",
+      "description": "GSAP easing curve"
+    },
+    "start": {
+      "type": "string",
+      "default": "top 85%",
+      "description": "ScrollTrigger start position"
+    }
+  }
+}
